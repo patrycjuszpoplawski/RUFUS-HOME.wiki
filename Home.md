@@ -1,3 +1,19 @@
+
+# 🟡 TREŚĆ OGŁOSZENIA
+
+### :bookmark_tabs: Opis początkowy
+
+> Odkryj **Critter Nation** – wielką, luksusową rezydencję stworzoną z myślą o fretkach, szczurach, szynszylach i koszatniczkach. Dwa **przestronne piętra** dadzą Twoim pupilom imponującą swobodę ruchu, ogromne powierzchnie do biegania i nieograniczoną radość ze wspinaczki, a Tobie daje możliwość **kreatywnego tworzenia** wymarzonego domu dla Twoich pociech. \
+\
+Prosty demontaż pięter i kołowa mobilności całej klatki, pozwoli ci ** z łatwością przekształcić** dużą klatkę **w dwie oddzielne**,  w pełni funkcjonalne mniejsze **klatki**, żeby zapewnić zwierzętom bezpieczną i komfortową izolację **w trudnych sytuacjach**, takich jak choroba, rekonwalescencja czy konflikty terytorialne. \
+\
+Jako doświadczeni opiekunowie licznego stada szczurów wiemy, jak ważna jest taka elastyczność. Postaw na komfort i bezpieczeństwo swoich pupili na najwyższym poziomie!
+
+
+---
+
+
+
 Welcome to the Klatka wiki!
 ![20251216_205017](https://github.com/user-attachments/assets/77c1319a-a357-467c-ba48-532e510d23e8)
 
