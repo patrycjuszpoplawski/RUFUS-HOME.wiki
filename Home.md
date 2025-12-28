@@ -1,3 +1,19 @@
+
+
+
+* **Krata tylna **(2 szt. ) – nieposiadające drzwiczek "plecy" klatki, po jednej na każdy moduł.
+* ** Krata boczna **(4 szt.) – boki klatki z wystającymi zaczepami blokującymi w górnej części.  Po dwie sztuki na moduł.
+* ** Krata górna (1 szt.) – duży prostokątny panel z charakterystycznymi stożkowymi bolcami łączącymi we wszystkich czterech rogach.
+
+Krata środkowa ( 1 szt.) - podłoga modułu górnego/sufit modułu dolnego: duży prostokątny panel siatkowy z wyciętym otworem w narożniku, umożliwiającym komunikację między piętrami; podłoga modułu górnego
+⦁	Krata dolna (podłoga całości) (1 szt.) – standardowy, duży prostokątny panel siatkowy stanowiący podłogę.
+⦁	Środkowa kratka podłogowa – duży prostokątny panel siatkowy z wyciętym otworem w narożniku, umożliwiającym komunikację między piętrami.
+• H: Kuweta dolna – plastikowa taca (taca denna), którą umieszcza się na samym spodzie klatki.
+• I: Kuweta środkowa – plastikowa taca z wycięciem, dopasowana do środkowego poziomu klatki.
+• J: Rampa (3 szt.), Klipsy (4 szt.) i Pokrowiec (3 szt.) – druciana rampa (kładka) służąca do przemieszczania się między poziomami, klipsy do jej mocowania oraz zdejmowany pokrowiec.
+• K: Podstawa: Wsporniki boczne (2 szt.) – główne elementy konstrukcyjne stanowiące boki podstawy klatki.
+• L: Podstawa: Listwy wspierające (4 szt.) – elementy montażowe podstawy, z których dwie posiadają wiele otworów, a dwie są gładkie.
+
 # 🟡 Nawigacja ogłoszeń
 
 | Główna |  Profil  | Dodaj  | Aktywne  |
