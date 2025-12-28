@@ -1,5 +1,14 @@
+# 🟡 Nawigacja ogłoszeń
 
-# 🟡 TREŚĆ OGŁOSZENIA
+| Główna |  Profil  | Dodaj  | Aktywne  |
+| ------------ | ------------ | ------------ | ------------ |
+| [OLX](http://olx.pl "OLX") | [Profil](olx.pl/myaccount/profile/ "Profil") | [Dodaj](HTTPS://olx.pl/adding "Dodaj") | [Aktywne](HTTPS://olx.pl/mojolx "Aktywne") |
+| [DD Toruń](https://ddtorun.pl/pl/9_ogloszenia "DD Toruń") | [Profil](https://ddtorun.pl/pl/26_moje-konto "Profil") | [Dodaj](https://ddtorun.pl/pl/334_dodaj-ogloszenie "Dodaj") | BRAK |
+| [Tablica](https://tablica.com/ "Tablica") | Profil | Dodaj | Aktywne |
+|  | Profil | Dodaj | Aktywne |
+|  | Profil | Dodaj | Aktywne |
+
+# 🟡 Treść ogłoszenia
 
 ### :bookmark_tabs: Opis początkowy
 
@@ -9,9 +18,43 @@ Prosty demontaż pięter i kołowa mobilności całej klatki, pozwoli ci ** z ł
 \
 Jako doświadczeni opiekunowie licznego stada szczurów wiemy, jak ważna jest taka elastyczność. Postaw na komfort i bezpieczeństwo swoich pupili na najwyższym poziomie!
 
+---
+
+### ❇️ Checklista zalet
+
+> **⭐ Imponująca przestrzeń i swoboda** \
+Klatka oferuje dwa niezależne, przestronne piętra, co zapewnia zwierzętom dużą powierzchnię do biegania i nieograniczone możliwości wspinaczki.\
+\
+**⭐ Pełny dostęp (Full Width Doors)**\
+Drzwi otwierają się na całą szerokość klatki, co eliminuje trudności podczas sprzątania i pozwala na wyciąganie elementów wyposażenia (kuwet, hamaków) bez konieczności demontażu czegokolwiek.\
+\
+**⭐ Możliwość podziału i izolacji**\
+Dzięki zamykanemu włazowi można łatwo przekształcić dużą klatkę w dwie oddzielne, w pełni funkcjonalne mniejsze jednostki. Jest to kluczowe w sytuacjach choroby, kwarantanny, rekonwalescencji lub konfliktów w stadzie.\
+\
+**⭐ Bezpieczny rozstaw prętów**\
+Odstęp między prętami wynosi około 1,2 cm (1/2 cala), co sprawia, że klatka jest bezpieczna nawet dla młodych szczurów i drobnych samic, chroniąc je przed ucieczką.\
+\
+**⭐ Pancerne bezpieczeństwo**\
+Konstrukcja wykonana jest ze stali na profilach kwadratowych, a zamki typu "Critter-Proof" z podwójnym ryglem są niemożliwe do otwarcia przez zwierzęta, choć człowiek może je obsłużyć jedną ręką.\
+\
+**⭐ Wsparcie dla aktywności fizycznej**\
+Horyzontalne pręty na całej powierzchni klatki tworzą wielką drabinkę wspinaczkową, co jest istotne dla zdrowia psychicznego i fizycznego aktywnych gryzoni.\
+\
+**⭐ Elastyczność i rozbudowa**\
+Klatka pozwala na dowolne rozmieszczenie platform, poidełek i innych akcesoriów. Istnieje również możliwość dalszej rozbudowy o kolejne piętra.\
+\
+**⭐ Mobilność i praktyczność**\
+Klatka jest wyposażona w kółka ułatwiające jej przemieszczanie oraz specjalny schowek na dole, w którym można przechowywać karmę i zapasowe akcesoria.\
+\
+**⭐ Trwałe wykończenie**\
+Powłoka w kolorze szarego młotka (Quartz Hammertone) jest odporna na uszkodzenia i skutecznie maskuje zarysowania.\
+\
+**⭐ Stabilność**\
+Solidna, stalowa konstrukcja o wadze około 40-50 kg zapewnia wyjątkową stabilność. Klatkę można porównać do modułowego apartamentowca, który w razie potrzeby pozwala na zamieszkanie dwóch rodzin w pełnym komforcie, a jego „przeszklone ściany” (szerokie drzwi) pozwalają właścicielowi na błyskawiczne i bezproblemowe przeprowadzenie generalnych porządków.\
 
 ---
 
+### Elementy wchodozące w skład klatki.
 
 
 Welcome to the Klatka wiki!
