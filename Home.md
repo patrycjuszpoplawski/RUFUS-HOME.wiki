@@ -1,6 +1,8 @@
 
 # 🟡 Nawigacja ogłoszeń
 
+## Tabela Implementacji
+
 |-| STRONA GŁÓWNA|  USTAWIENIA PROFILU  |  DODAWANIE OGŁOSZENIA  | DODANE OGŁOSZENIE  |
 | ------------ | ------------ | ------------ | ------------ | ------------ |
 |✅| [OLX](http://olx.pl "OLX") | [Ustawienia Profilu](olx.pl/myaccount/profile/ "Profil") | [Edytuj Aktywne Ogłoszenie](https://www.olx.pl/d/adding/edit/1050479628/?bs=olx_pro_listing "Edytuj Aktywne Ogłoszenie") | [Link do dodanego ogłoszenia](https://www.olx.pl/d/1050479628/?bs=olx_pro_listing "Link do Dodanego Ogłoszenia") |
