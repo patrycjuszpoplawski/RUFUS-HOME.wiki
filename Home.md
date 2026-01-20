@@ -1,12 +1,11 @@
+**Table of content:**
 
-<!--ts-->
-* [Nawigacja](#Nawigacja )
- * [Tabela Stanu](#Tabela_Stanu)
-  
-<!--te-->
-# Nawigacja
+- [Nawigacja Ogłoszeniami](#Nawigacja-Ogłoszeniami)
+  - [Tabela Nawigacyjna](#Tabela-Nawigacyjna)
 
-## Tabela_Stanu
+# Nawigacja Ogłoszeniami
+
+## Tabela Nawigacyjna
 
 |-| STRONA GŁÓWNA|  USTAWIENIA PROFILU  |  DODAWANIE OGŁOSZENIA  | DODANE OGŁOSZENIE  |
 | ------------ | ------------ | ------------ | ------------ | ------------ |
