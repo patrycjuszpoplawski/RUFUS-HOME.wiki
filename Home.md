@@ -1,6 +1,6 @@
 
 <!--ts-->
-* [Nawigacja Ogłoszeniami](#Nawigacja)
+* [Nawigacja Ogłoszeniami](#Nawigacja_Ogłoszeń)
  * [Usage](#usage)
   
 <!--te-->
