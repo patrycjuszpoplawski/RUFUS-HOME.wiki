@@ -1,13 +1,13 @@
 
 # 🟡 Nawigacja ogłoszeń
 
-| STRONA GŁÓWNA|  USTAWIENIA PROFILU  |  DODAWANIE OGŁOSZENIA  | DODANE OGŁOSZENIE  |
-| ------------ | ------------ | ------------ | ------------ |
-| [OLX](http://olx.pl "OLX") | [Profil](olx.pl/myaccount/profile/ "Profil") | [Edytuj Aktywne Ogłoszenie](https://www.olx.pl/d/adding/edit/1050479628/?bs=olx_pro_listing "Edytuj Aktywne Ogłoszenie") | [Link do dodanego ogłoszenia](https://www.olx.pl/d/1050479628/?bs=olx_pro_listing "Link do Dodanego Ogłoszenia") |
-| [DD Toruń](https://ddtorun.pl/pl/9_ogloszenia "DD Toruń") | [Profil](https://ddtorun.pl/pl/26_moje-konto "Profil") | [Dodaj Ogłoszenie](https://ddtorun.pl/pl/334_dodaj-ogloszenie "Dodaj Ogłozenie") | Nie Dodano |
-| [Tablica](https://tablica.com/ "Tablica") | Brak Profilu | Nie Dodano |
-|  | Profil | Dodaj | Aktywne |
-|  | Profil | Dodaj | Aktywne |
+|-| STRONA GŁÓWNA|  USTAWIENIA PROFILU  |  DODAWANIE OGŁOSZENIA  | DODANE OGŁOSZENIE  |
+| ------------ | ------------ | ------------ | ------------ | ------------ |
+|✅| [OLX](http://olx.pl "OLX") | [Profil](olx.pl/myaccount/profile/ "Profil") | [Edytuj Aktywne Ogłoszenie](https://www.olx.pl/d/adding/edit/1050479628/?bs=olx_pro_listing "Edytuj Aktywne Ogłoszenie") | [Link do dodanego ogłoszenia](https://www.olx.pl/d/1050479628/?bs=olx_pro_listing "Link do Dodanego Ogłoszenia") |
+|❌| [DD Toruń](https://ddtorun.pl/pl/9_ogloszenia "DD Toruń") | [Profil](https://ddtorun.pl/pl/26_moje-konto "Profil") | [Dodaj Ogłoszenie](https://ddtorun.pl/pl/334_dodaj-ogloszenie "Dodaj Ogłozenie") | Nie Dodano |
+|❌| [Tablica](https://tablica.com/ "Tablica") | Brak Danych | Brak Danych |
+||  | Profil | Dodaj | Aktywne |
+||  | Profil | Dodaj | Aktywne |
 
 ## Zadania
 
