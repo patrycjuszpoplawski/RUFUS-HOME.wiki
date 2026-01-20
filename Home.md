@@ -1,17 +1,4 @@
-**Table of content:**
-
-- [Nawigacja Ogłoszeniami](#1-nawigacja-og%C5%82oszeniami)
-  - [Stan Implementacji](#11-tabela-nawigacyjna)
-  - [Zasoby Dodatkowe](#brak)
-    - [Zasoby do Pobrania](#brak)  
-    - [Dane do Formularza](#brk)  
-- [Treść Ogłoszenia](#2-tre%C5%9B%C4%87-og%C5%82oszenia)
-  - [Zdjęcia do Ogłoszeń](#brak)
-  - [Treść Sformatowana](#22-tre%C5%9B%C4%87-formatowana)
-  - [Treść Bez Formatowania](#11-tre%C5%9B%C4%87-bez-formatowania)
-
-
-# 1. Nawigacja Ogłoszeniami
+# 1. NAWIGACJA OGŁOSZENIAMI
 
 ## 1.1. Tabela Implementacji
 
