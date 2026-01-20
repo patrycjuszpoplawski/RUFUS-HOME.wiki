@@ -1,4 +1,4 @@
-# 🟢 NAWIGACJA OGŁOSZENIAMI
+# 🟢 Nawigacja Ogłoszeniami
 
 ### Stan Implementacji
 
