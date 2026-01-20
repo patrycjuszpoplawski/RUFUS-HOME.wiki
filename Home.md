@@ -1,10 +1,10 @@
 
 <!--ts-->
-   * [Nawigacja Ogłoszeniami](#Nawigacja_ogłoszeń)
-   * [Usage](#usage)
+* [Nawigacja Ogłoszeniami](#Nawigacja Ogłoszeń)
+ * [Usage](#usage)
   
 <!--te-->
-# Nawigacja_ogłoszeń
+# Nawigacja Ogłoszeń
 
 ## Tabela Nawigacyjna
 
