@@ -26,6 +26,10 @@
 
 # 🟡 V1. Treść ogłoszenia - Wersja dla dopuszczalnych Specjalnych Znakow
 
+### Zdjęcia
+
+>do uzupelnienia
+
 ### :bookmark_tabs: Opis początkowy
 
 > Odkryj **Critter Nation** – wielką, luksusową rezydencję stworzoną z myślą o fretkach, szczurach, szynszylach i koszatniczkach. Dwa **przestronne piętra** dadzą Twoim pupilom imponującą swobodę ruchu, ogromne powierzchnie do biegania i nieograniczoną radość ze wspinaczki, a Tobie daje możliwość **kreatywnego tworzenia** wymarzonego domu dla Twoich pociech. \
@@ -71,7 +75,7 @@ Klatka jest wyposażona w kółka ułatwiające jej przemieszczanie oraz specjal
 > do uzupelnienia
 ---
 
-### Elementy wchodozące w skład klatki.
+# 🟡 V2. Treść ogłoszenia - Wersja dla niedopuszczalnych znaków Specjalnych Znakow
 
 
 Welcome to the Klatka wiki!
@@ -89,31 +93,6 @@ Welcome to the Klatka wiki!
 [Portale ogłoszeniowe - linki.html](https://github.com/user-attachments/files/24324614/Portale.ogloszeniowe.-.linki.html)
 [📌 Klatka - Treść Ogłoszenia.docx](https://github.com/user-attachments/files/24324615/Klatka.-.Tresc.Ogloszenia.docx)
 [📑 Treść do formularza ogłoszenia- copy pasta.html](https://github.com/user-attachments/files/24324616/Tresc.do.formularza.ogloszenia-.copy.pasta.html)
-
-
-
-
-
-----
-![20251216_204902](https://github.com/user-attachments/assets/877b175d-456b-4514-9913-275494c65768)
-![20251216_204926](https://github.com/user-attachments/assets/0501cb07-f000-4d95-9563-c4cd8a70b6bd)
-![20251216_204953](https://github.com/user-attachments/assets/b495f4f7-1d5a-4106-b7c3-4cdca4ce4222)
-![20251216_205011](https://github.com/user-attachments/assets/a18df8d4-983f-4059-96cc-00de0eb3029a)
-![20251216_205025](https://github.com/user-attachments/assets/7e5eced8-63fc-44f2-b94a-33f0c2413475)
-![20251216_205029](https://github.com/user-attachments/assets/042c7cae-6454-4ea9-922f-2267b5fb1583)
-![20251216_204749](https://github.com/user-attachments/assets/4d9399f6-16c8-453b-b68e-73b17c72a28c)
-![20251216_204803](https://github.com/user-attachments/assets/cbb87bf4-dec4-49d5-8012-38d53e0b0f58)
-![20251216_204821](https://github.com/user-attachments/assets/7f930a80-218c-478a-a860-425f67c0440c)
-![20251216_204835](https://github.com/user-attachments/assets/d36d78af-4cdc-4e1e-b4a7-56ce1d030a9e)
-![20251216_204846](https://github.com/user-attachments/assets/b6e27091-45c6-49c2-a709-1be5145243ad)
-![20251216_204914](https://github.com/user-attachments/assets/6bb004f0-f7b5-447a-a1b6-2e861a8de471)
-![20251216_204922](https://github.com/user-attachments/assets/83cdd44d-aae9-4be1-a0f1-6f418146ffd8)
-![20251216_204930](https://github.com/user-attachments/assets/98f7772d-37ed-4f55-bd4d-c2dbe6fe71a5)
-![20251216_204941](https://github.com/user-attachments/assets/fe95622f-f698-4b05-8247-91b340ff8355)
-![20251216_204945](https://github.com/user-attachments/assets/32b1e8d7-3fa9-4cf5-b8f8-e827ffdf7e3a)
-![20251216_204958](https://github.com/user-attachments/assets/70c34b3f-1895-41a4-b191-20b79a40f23a)
-![20251216_205007](https://github.com/user-attachments/assets/b27492fc-cc24-48f7-8537-ffe887807699)
-![20251216_205032](https://github.com/user-attachments/assets/4ae6429b-eb35-493d-9c00-b88eceef1044)
 
 
 //||  | Profil | Dodaj | Aktywne |
