@@ -3,9 +3,9 @@
 - [Nawigacja Ogłoszeniami](#-nawigacja-og%C5%82oszeniami)
   - [Tabela Nawigacyjna](#a-Tabela-Nawigacyjna)
 
-# 📍 Nawigacja Ogłoszeniami
+# 1. Nawigacja Ogłoszeniami
 
-## a) Tabela Nawigacyjna
+## 1.1. Tabela Nawigacyjna
 
 |-| STRONA GŁÓWNA|  USTAWIENIA PROFILU  |  DODAWANIE OGŁOSZENIA  | DODANE OGŁOSZENIE  |
 | ------------ | ------------ | ------------ | ------------ | ------------ |
