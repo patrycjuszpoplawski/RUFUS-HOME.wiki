@@ -1,3 +1,6 @@
+## Spis Treści
+/do uzupelnienia
+
 ## 📝 Zadania i Progress
 
 ### Profile i Dane
