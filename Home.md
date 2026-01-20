@@ -1,8 +1,6 @@
-# 1. NAWIGACJA OGŁOSZENIAMI
+# 🟢 NAWIGACJA OGŁOSZENIAMI
 
-## 1.1. Zarzadzanie
-
-### 🟢 Stan Implementacji
+### Stan Implementacji
 
 |Stan| SERWIS | PROFIL  |  ➕/⚙️  |  DODANE OGŁOSZENIA  | PREMIUM STAN|
 | ------------ | ------------ | ------------ | ------------ | ------------ |  ------------ |
