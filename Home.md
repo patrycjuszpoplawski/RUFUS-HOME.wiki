@@ -1,6 +1,6 @@
 
 <!--ts-->
-* [Nawigacja](https://github.com/patrycjuszpoplawski/Klatka/wiki#nawigacja-og%C5%82osze%C5%844)(https://github.com/patrycjuszpoplawski/Klatka/wiki#nawigacja-og%C5%82osze%C5%84)
+* [Nawigacja](https://github.com/patrycjuszpoplawski/Klatka/wiki#nawigacja-og%C5%82osze%C5%844)
  * [Usage](#usage)
   
 <!--te-->
