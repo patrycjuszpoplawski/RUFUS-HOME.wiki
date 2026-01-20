@@ -15,10 +15,10 @@
 
 ## 1.1. Tabela Nawigacyjna
 
-|Stan| STRONA GŁÓWNA|  USTAWIENIA PROFILU  |  DODAJ/EDYTUJ  | DODANE OGŁOSZENIE  |
+|Stan| STRONA GŁÓWNA|  ⚙️ PROFILU  |  ➕/⚙️ OGŁOSZENIE  | 🚀 AKTYWNE  |
 | ------------ | ------------ | ------------ | ------------ | ------------ |
-|✅| [OLX](http://olx.pl "OLX") | [Ustawienia Profilu](olx.pl/myaccount/profile/ "Profil") | [Edytuj Aktywne Ogłoszenie](https://www.olx.pl/d/adding/edit/1050479628/?bs=olx_pro_listing "Edytuj Aktywne Ogłoszenie") | [Link do dodanego ogłoszenia](https://www.olx.pl/d/1050479628/?bs=olx_pro_listing "Link do Dodanego Ogłoszenia") |
-|✅| [DD Toruń](https://ddtorun.pl/pl/9_ogloszenia "DD Toruń")| [Ustawienia Profilu](https://ddtorun.pl/pl/26_moje-konto "Ustawienia Profilu") | [Edytuj Aktywne Ogłoszenie](https://ddtorun.pl/pl/926_ogloszenia-hub/929_edytuj-ogloszenie/4183.html-hshu1srf6 "Edytuj Aktywne Ogłoszenie") | [Link do dodanego ogłoszenia](https://ddtorun.pl/pl/984_pozostale/331_sprzedam/4183_midwest-critter-nation-162-double-unit-luksus-rezydencja-dla-szczurow-i-innych-gryzoni.html "Link do Dodanego Ogłoszenia") |
+|✅| [OLX](http://olx.pl "OLX") | [⚙️ Profilu](olx.pl/myaccount/profile/ "Profil") | [Edytuj Aktywne](https://www.olx.pl/d/adding/edit/1050479628/?bs=olx_pro_listing "Edytuj Aktywne") | [Aktywne Ogłoszenie (Link)](https://www.olx.pl/d/1050479628/?bs=olx_pro_listing "Aktywne Ogłoszenie (Link)") |
+|✅| [DD Toruń](https://ddtorun.pl/pl/9_ogloszenia "DD Toruń")| [⚙️ Profilu](https://ddtorun.pl/pl/26_moje-konto "Ustawienia Profilu") | [Edytuj Aktywne](https://ddtorun.pl/pl/926_ogloszenia-hub/929_edytuj-ogloszenie/4183.html-hshu1srf6 "Edytuj Aktywne Ogłoszenie") | [Aktywne Ogłoszenie (Link)](https://ddtorun.pl/pl/984_pozostale/331_sprzedam/4183_midwest-critter-nation-162-double-unit-luksus-rezydencja-dla-szczurow-i-innych-gryzoni.html "Aktywne Ogłoszenie (Link)") |
 |❌| [Tablica](https://tablica.com/ "Tablica") | Brak Danych | Brak Danych | Brak Danych|
 
 ## 1.2. Zasoby w Formie Plików
