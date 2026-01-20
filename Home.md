@@ -1,7 +1,7 @@
 
 # 🟡 Nawigacja ogłoszeń
 
-| Główna |  Profil  | Dodaj  | LINK DO OGŁOSZENIA  |
+| LINK DO STRONY GŁOWNEJ|  LINK DO USTAWIEŃ PROFILU  | LINK DO DODAWANIA/EDYCJI PO DODANIU OGŁOSZENIA  | LINK DO OGŁOSZENIA  |
 | ------------ | ------------ | ------------ | ------------ |
 | [OLX](http://olx.pl "OLX") | [Profil](olx.pl/myaccount/profile/ "Profil") | [Dodaj](HTTPS://olx.pl/adding "Dodaj") | [LINK DO DODANEGO OGLOSZENIA](https://www.olx.pl/d/1050479628/?bs=olx_pro_listing "LINK DO DODANEGO OGŁOSZENIA") |
 | [DD Toruń](https://ddtorun.pl/pl/9_ogloszenia "DD Toruń") | [Profil](https://ddtorun.pl/pl/26_moje-konto "Profil") | [Dodaj](https://ddtorun.pl/pl/334_dodaj-ogloszenie "Dodaj") | BRAK |
