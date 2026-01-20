@@ -8,7 +8,6 @@
  "Edytuj Aktywne Ogłoszenie") | [Link do dodanego ogłoszenia](https://ddtorun.pl/pl/984_pozostale/331_sprzedam/4183_midwest-critter-nation-162-double-unit-luksus-rezydencja-dla-szczurow-i-innych-gryzoni.html "Link do Dodanego Ogłoszenia") |
 |❌| [Tablica](https://tablica.com/ "Tablica") | Brak Danych | Brak Danych | Brak Danych|
 
-
 ## Zadania
 
 ### Profile i Dane
