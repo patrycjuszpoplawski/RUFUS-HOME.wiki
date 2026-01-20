@@ -1,6 +1,6 @@
 **Table of content:**
 
-- [Nawigacja Ogłoszeniami](#1-nawigacja-og%C5%82oszeniam)
+- [Nawigacja Ogłoszeniami](#1-nawigacja-og%C5%82oszeniami)
   - [Tabela Nawigacyjna](#11-tabela-nawigacyjna)
 
 # 1. Nawigacja Ogłoszeniami
@@ -15,7 +15,11 @@
 
  
 
-# 🟡 V1. Treść ogłoszenia - Wersja dla dopuszczalnych Specjalnych Znakow
+# 2. Treść ogłoszenia
+
+## 2.2 Treść Formatowana
+
+## 2.3 Treść Bez Formatowania
 
 ### Zdjęcia
 
