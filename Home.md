@@ -6,7 +6,7 @@
 
 |Stan| SERWIS | PROFIL  |  ➕/⚙️  |  DODANE OGŁOSZENIA  | PREMIUM STAN|
 | ------------ | ------------ | ------------ | ------------ | ------------ |  ------------ |
-|✅| [OLX](http://olx.pl "OLX") | [Edytuj Profil](olx.pl/myaccount/profile/ "Profil") | [Edytuj Aktywne Ogłoszenie] (https://www.olx.pl/d/adding/edit/1050479628/?bs=olx_pro_listing "Edytuj Aktywne Ogłoszenie") | [Aktywne Ogłoszenie (Link)](https://www.olx.pl/d/1050479628/?bs=olx_pro_listing "Aktywne Ogłoszenie (Link)") | BRAK |
+|✅| [OLX](http://olx.pl "OLX") | [Edytuj Profil](olx.pl/myaccount/profile/ "Profil") | [Edytuj Aktywne Ogłoszenie] (https://www.olx.pl/d/adding/edit/1050479628/?bs=olx_pro_listing "Edytuj Aktywne Ogłoszenie") | [Aktywne Ogłoszenie (Link)](https://www.olx.pl/d/1050479628/?bs=olx_pro_listing "Aktywne Ogłoszenie (Link)" | BRAK |
 |✅| [DD Toruń](https://ddtorun.pl/pl/9_ogloszenia "DD Toruń")| [Edytuj Profil](https://ddtorun.pl/pl/26_moje-konto "Ustawienia Profilu") | [Edytuj Aktywne Ogłoszenie](https://ddtorun.pl/pl/926_ogloszenia-hub/929_edytuj-ogloszenie/4183.html-hshu1srf6 "Edytuj Aktywne Ogłoszenie") | [Aktywne Ogłoszenie (Link)](https://ddtorun.pl/pl/984_pozostale/331_sprzedam/4183_midwest-critter-nation-162-double-unit-luksus-rezydencja-dla-szczurow-i-innych-gryzoni.html "Aktywne Ogłoszenie (Link)") | BRAK |
 |❌| [Tablica](https://tablica.com/ "Tablica") | Edytuj Profil | Dodaj Ogłoszenie | Niedodane | BRAK |
 
