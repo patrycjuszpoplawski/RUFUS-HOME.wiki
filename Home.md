@@ -1,7 +1,12 @@
 
-# 1. Nawigacja ogłoszeń
+<!--ts-->
+   * [Nawigacja Ogłoszeniami](#Nawigacja_ogłoszeń)
+   * [Usage](#usage)
+  
+<!--te-->
+# Nawigacja_ogłoszeń
 
-## 1.1. Tabela Nawigacyjna
+## Tabela Nawigacyjna
 
 |-| STRONA GŁÓWNA|  USTAWIENIA PROFILU  |  DODAWANIE OGŁOSZENIA  | DODANE OGŁOSZENIE  |
 | ------------ | ------------ | ------------ | ------------ | ------------ |
