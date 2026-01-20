@@ -1,6 +1,6 @@
-# 🟢 Nawigacja Ogłoszeniami
+#  🟢 Nawigacja Główna
 
-### Stan Implementacji
+## Stan Implementacji
 
 |Stan| SERWIS | PROFIL  |  ➕/⚙️  |  DODANE OGŁOSZENIA  | PREMIUM STAN|
 | ------------ | ------------ | ------------ | ------------ | ------------ |  ------------ |
