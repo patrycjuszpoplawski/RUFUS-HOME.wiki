@@ -1,12 +1,12 @@
 
 <!--ts-->
-* [Nawigacja Ogłoszeniami](#Nawigacja_Ogłoszeń)
+* [Nawigacja](#https://github.com/patrycjuszpoplawski/Klatka/wiki#nawigacja-og%C5%82osze%C5%84)
  * [Usage](#usage)
   
 <!--te-->
-# Nawigacja Ogłoszeń
+# Nawigacja
 
-## Tabela Nawigacyjna
+# Nawigacyjna
 
 |-| STRONA GŁÓWNA|  USTAWIENIA PROFILU  |  DODAWANIE OGŁOSZENIA  | DODANE OGŁOSZENIE  |
 | ------------ | ------------ | ------------ | ------------ | ------------ |
