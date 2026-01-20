@@ -1,6 +1,6 @@
 **Table of content:**
 
-- [Nawigacja Ogłoszeniami](#📍_Nawigacja-Ogłoszeniami)
+- [Nawigacja Ogłoszeniami](#-nawigacja-og%C5%82oszeniami)
   - [Tabela Nawigacyjna](#a-Tabela-Nawigacyjna)
 
 # 📍 Nawigacja Ogłoszeniami
