@@ -1,9 +1,9 @@
 **Table of content:**
 
-- [Nawigacja Ogłoszeniami](#1-Nawigacja-Ogłoszeniami)
+- [Nawigacja Ogłoszeniami](#📍-Nawigacja-Ogłoszeniami)
   - [Tabela Nawigacyjna](#a-Tabela-Nawigacyjna)
 
-# 1) Nawigacja Ogłoszeniami
+# 📍 Nawigacja Ogłoszeniami
 
 ## a) Tabela Nawigacyjna
 
