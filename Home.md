@@ -1,11 +1,11 @@
 **Table of content:**
 
-- [Nawigacja Ogłoszeniami](#1.-Nawigacja-Ogłoszeniami)
+- [Nawigacja Ogłoszeniami](#1)-Nawigacja-Ogłoszeniami)
  - [Tabela Nawigacyjna](#1.1.-Tabela-Nawigacyjna)
 
-# 1. Nawigacja Ogłoszeniami
+# 1) Nawigacja Ogłoszeniami
 
-## 1.1. Tabela Nawigacyjna
+## Tabela Nawigacyjna
 
 |-| STRONA GŁÓWNA|  USTAWIENIA PROFILU  |  DODAWANIE OGŁOSZENIA  | DODANE OGŁOSZENIE  |
 | ------------ | ------------ | ------------ | ------------ | ------------ |
