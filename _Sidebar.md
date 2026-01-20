@@ -1,5 +1,4 @@
-
-## Zadania
+## 📝 Zadania i Progress
 
 ### Profile i Dane
 * [x] Utworzyć i uzupełnić profil OLX
