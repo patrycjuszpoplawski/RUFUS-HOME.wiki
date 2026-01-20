@@ -1,7 +1,7 @@
 **Table of content:**
 
 1. [Nawigacja Ogłoszeniami](#Nawigacja-Ogłoszeniami)
- [Tabela Nawigacyjna](#Tabela-Nawigacyjna)
+- [Tabela Nawigacyjna](#Tabela-Nawigacyjna)
 
 # Nawigacja Ogłoszeniami
 
