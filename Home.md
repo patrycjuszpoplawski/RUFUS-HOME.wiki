@@ -24,7 +24,7 @@
 * [ ] Ustanowić Agent's Eye on DD Toruń
 * [ ] Ustanowić Agent's Eye on Tablica
 
-# 🟡 Treść ogłoszenia
+# 🟡 V1. Treść ogłoszenia - Wersja dla dopuszczalnych Specjalnych Znakow
 
 ### :bookmark_tabs: Opis początkowy
 
@@ -61,13 +61,14 @@ Klatka pozwala na dowolne rozmieszczenie platform, poidełek i innych akcesorió
 \
 **⭐ Mobilność i praktyczność**\
 Klatka jest wyposażona w kółka ułatwiające jej przemieszczanie oraz specjalny schowek na dole, w którym można przechowywać karmę i zapasowe akcesoria.\
-\
-**⭐ Trwałe wykończenie**\
-Powłoka w kolorze szarego młotka (Quartz Hammertone) jest odporna na uszkodzenia i skutecznie maskuje zarysowania.\
-\
-**⭐ Stabilność**\
-Solidna, stalowa konstrukcja o wadze około 40-50 kg zapewnia wyjątkową stabilność. Klatkę można porównać do modułowego apartamentowca, który w razie potrzeby pozwala na zamieszkanie dwóch rodzin w pełnym komforcie, a jego „przeszklone ściany” (szerokie drzwi) pozwalają właścicielowi na błyskawiczne i bezproblemowe przeprowadzenie generalnych porządków.\
 
+### 👉 Specyfikacja
+
+> do uzupelnienia
+
+# 🟡 V2. Treść ogłoszenia - Wersja dla niedopuszczalnych znaków Specjalnych Znakow
+
+> do uzupelnienia
 ---
 
 ### Elementy wchodozące w skład klatki.
