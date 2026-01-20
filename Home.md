@@ -2,7 +2,7 @@
 
 ## 1.1. Zarzadzanie
 
-### Stan Implementacji
+### 🟢 Stan Implementacji
 
 |Stan| SERWIS | EDYCJA PROFILU  |  ➕/⚙️ OGŁOSZENIE  |  DODANE OGŁOSZENIA  |
 | ------------ | ------------ | ------------ | ------------ | ------------ |
@@ -10,7 +10,7 @@
 |✅| [DD Toruń](https://ddtorun.pl/pl/9_ogloszenia "DD Toruń")| [Edytuj Profil](https://ddtorun.pl/pl/26_moje-konto "Ustawienia Profilu") | [Edytuj Aktywne Ogłoszenie](https://ddtorun.pl/pl/926_ogloszenia-hub/929_edytuj-ogloszenie/4183.html-hshu1srf6 "Edytuj Aktywne Ogłoszenie") | [Aktywne Ogłoszenie (Link)](https://ddtorun.pl/pl/984_pozostale/331_sprzedam/4183_midwest-critter-nation-162-double-unit-luksus-rezydencja-dla-szczurow-i-innych-gryzoni.html "Aktywne Ogłoszenie (Link)") |
 |❌| [Tablica](https://tablica.com/ "Tablica") | Edytuj Profil | Dodaj Ogłoszenie | Niedodane |
 
-### Tabela Zarządzania
+###  🟢  Tabela Zarządzania
 
  LINK DO OGŁOSZENIA | PREMIUM STAN  |  PREMIUM DETALE  |  WYKONANIE WTÓRNEJ KOREKTY  |
 | ------------ | ------------ | ------------ | ------------ | 
