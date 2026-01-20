@@ -1,7 +1,4 @@
-## Spis Treści
-/do uzupelnienia
-
-## 📝 Zadania i Progress
+# 📝 Zadania i Progress
 
 ### Profile i Dane
 * [x] Utworzyć i uzupełnić profil OLX
