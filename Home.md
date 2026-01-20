@@ -24,7 +24,7 @@
 ## 1.2. Tabela Zarządzania
 
  LINK DO OGŁOSZENIA | PREMIUM?  |  PREMIUM DETALE  |  WTÓRNA KOREKTA  |
-| ------------ | ------------ | ------------ | ------------ | ------------ |
+| ------------ | ------------ | ------------ | ------------ | 
 |[Ogłoszenie na OLX](https://www.olx.pl/d/1050479628/?bs=olx_pro_listing "Ogłoszenie na OLX")| NIEAKTYWNE | NIE DOTYCZY | NIE|
 
 
