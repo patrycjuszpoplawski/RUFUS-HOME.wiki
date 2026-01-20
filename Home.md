@@ -10,7 +10,7 @@
 
 
 
-# 2. Treść ogłoszenia
+# 🟢 Instrukcja Aplikacji Treści
 
 ## 2.2 Treść Formatowana
 
