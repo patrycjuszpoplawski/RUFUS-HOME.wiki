@@ -1,7 +1,5 @@
 # Nawigacja Główna
 
-## 🟢 Stan Implementacji
-
 |Stan| SERWIS | PROFIL  |  ➕/⚙️  |  DODANE OGŁOSZENIA  | PREMIUM STAN|
 | ------------ | ------------ | ------------ | ------------ | ------------ |  ------------ |
 |✅| [OLX](http://olx.pl "OLX") | [Edytuj Profil](olx.pl/myaccount/profile/ "Profil") | [Edytuj Aktywne Ogłoszenie](https://www.olx.pl/d/adding/edit/1050479628/?bs=olx_pro_listing "Edytuj Aktywne Ogłoszenie") | [Aktywne Ogłoszenie (Link)](https://www.olx.pl/d/1050479628/?bs=olx_pro_listing "Aktywne Ogłoszenie (Link)") | BRAK |
