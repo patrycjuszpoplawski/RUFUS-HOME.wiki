@@ -1,14 +1,26 @@
-## POSTEP OGOLNY
+### POSTEP WDRAŻANIA OGLOSZEN
 
-SAMODZIELNE SERWISY. Status ok gdy PROFIL I DANE WYPELNIONE, OGLOSZENIE DODANE W JAKIEJKOLWIEK WERSJI -NAWET DO DOPRAOWANIA,M STATUS NIE OK GDY KTOREGOS BRAK,💻🚪 DOORS OZNACZ ALINK DO STRONY POZA TYM WIKI, SYMBOL KANCUCH TO LINK-SKROT PRZERZUCAJACY DO KONKRETNEGO MIEJSCA W KONKRETNYCH PODSTONACH.
+Lorem ipsum. Lorem ipsum. Lorem ipsum. Lorem ipsum. Lorem ipsum. Lorem ipsum. Lorem ipsum. Lorem ipsum. Lorem ipsum. Lorem ipsum. v
+Lorem ipsum. Lorem ipsum. Lorem ipsum. Lorem ipsum. Lorem ipsum. Lorem ipsum. Lorem ipsum. Lorem ipsum. Lorem ipsum. Lorem ipsum.Lorem ipsum. Lorem ipsum. Lorem ipsum. Lorem ipsum. Lorem ipsum. Lorem ipsum. Lorem ipsum. Lorem ipsum. Lorem ipsum. Lorem ipsum.Lorem ipsum. Lorem ipsum. Lorem ipsum. Lorem ipsum. Lorem ipsum. Lorem ipsum. Lorem ipsum. Lorem ipsum. Lorem ipsum. Lorem ipsum.Lorem ipsum. Lorem ipsum. Lorem ipsum. Lorem ipsum. Lorem ipsum. Lorem ipsum. Lorem ipsum. Lorem ipsum. Lorem ipsum. Lorem ipsum.
 
 
-C
-|Stan| SERWIS | PROFIL I DANE | IMPLEMENTACJA OGŁOSZENIA | INSTRUKCJE I ZASOBY | DO POPRAWEK V2? |
-| :------------: | :------------ | ------------ | ------------ | ------------ |------------ |
-|✅|🌐 [OLX](http://olx.pl "OLX")| [Uzupełniony Profil](https://olx.pl/myaccount/profile/ "Profil") 🚪| [Aktywne Ogłoszenie](https://www.olx.pl/d/1050479628/?bs=olx_pro_listing) 🚪 | [Dla OLX](#INCOMING1) 🔗 | TAK |
-|✅| 🌐  [DD Toruń](https://ddtorun.pl/pl/9_ogloszenia "DD Toruń") | [Uzupełniony Profil (Link)](https://ddtorun.pl/pl/26_moje-konto "Ustawienia Profilu") | [Aktywne Ogłoszenie (Link)](https://ddtorun.pl/pl/984_pozostale/331_sprzedam/4183_midwest-critter-nation-162-double-unit-luksus-rezydencja-dla-szczurow-i-innych-gryzoni.html) | [Dla DD Toruń ](#INCOMING2) | TAK |
-|❌| 🌐  [Tablica](https://tablica.com/ "Tablica") | [Uzupełnij Dane (Link)](https://tablica.com/users/profile.html) | [Dodaj Ogłoszenie](https://tablica.com/ogloszenia/dodaj.html) |  [Dla Tablica](#INCOMING3) | TAK |
+|STATE| STRONA GLÓWNA | PROFIL I DANE | IMPLEMENTACJA OGŁOSZENIA | INSTRUKCJE I ZASOBY | Wymagany Update? |
+| :------------: | :------------ | :------------ | :------------ | :------------ | :------------: |
+|✅| 🌐 [OLX](http://olx.pl "OLX")| 🌐 [Uzupełniony Profil](https://olx.pl/myaccount/profile/ ) | 🌐 [Aktywne Ogłoszenie](https://www.olx.pl/d/1050479628/?bs=olx_pro_listing) | 🔗 [Dla OLX](#INCOMING1) | `TAK` |
+|✅| 🌐 [DD Toruń](https://ddtorun.pl/pl/9_ogloszenia) | 🌐 [Uzupełniony Profil](https://ddtorun.pl/pl/26_moje-konto "Ustawienia Profilu") | 🌐 [Aktywne Ogłoszenie](https://ddtorun.pl/pl/984_pozostale/331_sprzedam/4183_midwest-critter-nation-162-double-unit-luksus-rezydencja-dla-szczurow-i-innych-gryzoni.html) | 🔗 [Dla DD Toruń](#INCOMING2) | `TAK` |
+|🔷| 🌐 [Tablica](https://tablica.com/) | 🌐 [Uzupełnij Dane](https://tablica.com/users/profile.html)| 🌐 [Dodaj Ogłoszenie](https://tablica.com/ogloszenia/dodaj.html) | 🔗 [Dla Tablica](#INCOMING3) | `TAK` |
+|❌| 🌐 [Allegro Lokalnie](URL-HERE) | 🌐 [Uzupełnij Dane](URL-HERE) | 🌐 [Dodaj Ogłoszenie](URL-HERE) | 🔗 [Dla Allegro Lokalnie](#INCOMING4) | `TAK` |
+
+SZYBKIE-KOPIUJ WKLEJ 
+
+|STATE| STRONA GLÓWNA | PROFIL LINK  | IMPLEMENTACJA OGŁOSZENIA | INSTRUKCJE I ZASOBY | Wymagany Update? |
+| :------------: | :------------ | :------------ | :------------ | :------------ | :------------: |
+|✅| 🌐 [OLX](http://olx.pl "OLX")| [Uzupełniony Profil]`(https://olx.pl/myaccount/profile/ ) | 🌐 [Aktywne Ogłoszenie](https://www.olx.pl/d/1050479628/?bs=olx_pro_listing) | 🔗 [Dla OLX](#INCOMING1) | `TAK` |
+|✅| 🌐 [DD Toruń](https://ddtorun.pl/pl/9_ogloszenia) | 🌐 [Uzupełniony Profil](https://ddtorun.pl/pl/26_moje-konto "Ustawienia Profilu") | 🌐 [Aktywne Ogłoszenie](https://ddtorun.pl/pl/984_pozostale/331_sprzedam/4183_midwest-critter-nation-162-double-unit-luksus-rezydencja-dla-szczurow-i-innych-gryzoni.html) | 🔗 [Dla DD Toruń](#INCOMING2) | `TAK` |
+|🔷| 🌐 [Tablica](https://tablica.com/) | 🌐 [Uzupełnij Dane](https://tablica.com/users/profile.html)| 🌐 [Dodaj Ogłoszenie](https://tablica.com/ogloszenia/dodaj.html) | 🔗 [Dla Tablica](#INCOMING3) | `TAK` |
+|❌| 🌐 [Allegro Lokalnie](URL-HERE) | 🌐 [Uzupełnij Dane](URL-HERE) | 🌐 [Dodaj Ogłoszenie](URL-HERE) | 🔗 [Dla Allegro Lokalnie](#INCOMING4) | `TAK` |
+
+
 
 GRUPY FACEBOOK
 
