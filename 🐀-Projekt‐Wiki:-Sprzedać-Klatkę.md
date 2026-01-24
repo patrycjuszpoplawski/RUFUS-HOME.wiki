@@ -1,10 +1,10 @@
 # Nawigacja Główna
 
 ### 🪧 Tabela Stanu Ogłoszeń
-W tej sekcji `Stan`
 
+W tej sekcji 🛈 to kolumna z informacją, czy ogłoszenie jest opublikowane: ✅ oznacza, że ogłoszenie jest opublikowane (niezależnie od jakości), zaś ❌, że nie. Kolumna `SERWIS` zawiera link do strony głównej danego portalu z ogłoszeniami. Sekcja `EDYCJA PROFILU' to link do logowania lub, jeżeli zalogowany, edycji oraz podglądu danych profilowych, kontaktowych oraz potrzebnych do płatności. Kolumna `EDYCJA OGŁOSZENIA` zawiera link do edycji opublikowanego ogłoszenia lub link do dodania ogłoszenia. Kolumna `ZOBACZ OGŁOSZENIE` odsyła do dodanego ogłoszenia lub ma status `Niedodane' jeżeli nie jest opublikowane.
 
-| | SERWIS | EDYCJA PROFILU  |  ➕/⚙️  |  DODANE OGŁOSZENIA  | 
+|🛈|SERWIS|EDYCJA PROFILU|EDYCJA OGŁOSZENIA |ZOBACZ OGŁOSZENIE| 
 | :------------: | :------------  | :------------ | :------------ | :------------ |  
 |✅| [OLX](http://olx.pl "OLX") | [Edytuj Profil](olx.pl/myaccount/profile/ "Profil") | [Edytuj Aktywne Ogłoszenie](https://www.olx.pl/d/adding/edit/1050479628/?bs=olx_pro_listing "Edytuj Aktywne Ogłoszenie") | [Aktywne Ogłoszenie (Link)](https://www.olx.pl/d/1050479628/?bs=olx_pro_listing "Aktywne Ogłoszenie (Link)") |
 |✅| [DD Toruń](https://ddtorun.pl/pl/9_ogloszenia "DD Toruń")| [Edytuj Profil](https://ddtorun.pl/pl/26_moje-konto "Ustawienia Profilu") | [Edytuj Aktywne Ogłoszenie](https://ddtorun.pl/pl/926_ogloszenia-hub/929_edytuj-ogloszenie/4183.html-hshu1srf6 "Edytuj Aktywne Ogłoszenie") | [Aktywne Ogłoszenie (Link)](https://ddtorun.pl/pl/984_pozostale/331_sprzedam/4183_midwest-critter-nation-162-double-unit-luksus-rezydencja-dla-szczurow-i-innych-gryzoni.html "Aktywne Ogłoszenie (Link)") |
@@ -12,13 +12,8 @@ W tej sekcji `Stan`
 
 
 
-
-
-
-
-## Skróty do Zasobów
-
-
+| | SERWIS | EDYCJA PROFILU  |  ➕/⚙️  |  DODANE OGŁOSZENIA  | 
+| :------------: | :------------  | :------------ | :------------ | :------------ |  
 
 
 
